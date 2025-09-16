@@ -1,0 +1,467 @@
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+body {
+  /*   background-image: url('moz-extension://65128755-902a-4144-9b56-8007bd546279/agnas.jpeg');
+background-repeat: repeat;
+background-size: auto; */
+  /*     background: #de9dd2 */
+}
+
+#agnas {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  z-index: 9999;
+  width: 100px;
+  height: auto;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  /*     background: red; */
+  /*     padding: 20px 0px; */
+  /*     gap: 50px; */
+}
+
+#umaPane {
+  order: 2;
+
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 2%;
+  
+  border: 2px solid #aadd9a;
+  border-radius: 5px;
+  
+  padding: 20px 0;
+}
+
+#umaPane > div {
+  display: block;
+}
+
+#topPane {
+  order: 4;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  border: 2px solid #794016;
+  border-radius: 5px;
+
+  gap: 50px;
+
+  padding: 50px 0px;
+}
+
+#resultsPaneWrapper {
+  /*     display: none; */
+  order: 5;
+  
+  border: 2px solid;
+  border-radius: 5px;
+  
+  padding: 20px 0;
+
+  #infoTables {
+      table {
+          border-radius: 0.25rem;
+          margin-bottom: 50px;
+          padding: 5px;
+          
+          border-collapse: unset;
+          
+          font-size: 1rem;
+          
+          caption {
+              margin-bottom: 10px;
+              font-size: 20px;
+          }
+          
+          tbody tr th {
+              text-wrap: wrap;
+          }
+      }
+      
+      table:nth-of-type(1) {
+          border: 2px solid rgb(68, 135, 203);
+      }
+      
+      table:nth-of-type(2) {
+          border: 2px solid rgb(197, 42, 42);
+      }
+  }
+}
+
+#umaPaneButton {
+  order: 1;
+}
+
+#topPaneButton {
+  order: 3;
+}
+
+#topPaneButton,
+#umaPaneButton {
+  background: linear-gradient(135deg, #de9dd2 0%, #e0e7ff 100%);
+  cursor: pointer;
+  text-align: center;
+  border-radius: 0.25rem;
+  padding: 10px 0;
+
+  font-weight: bold;
+  z-index: 9999;
+}
+
+#topPaneButton {
+  position: sticky;
+  top: 39px;
+}
+
+#umaPaneButton {
+  position: sticky;
+  top: 0;
+}
+
+
+
+
+/* uma pane */
+.umaTab {
+  display: none;
+  cursor: pointer;
+}
+
+.umaSelectInput {
+  background: #ebe5e5;
+  border-radius: 5px;
+}
+
+.horseSkillList .skill {
+  cursor: pointer;
+  transition: transform .1s;
+}
+
+.horseSkillList .skill:hover {
+  transform: scale(1.02);
+}
+
+/* top pane */
+.racetrackWrapper {
+  width: 100% !important;
+}
+
+.racetrackView {
+  margin-left: 17%;
+}
+
+#runPane {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(5, auto);
+  grid-column-gap: 20px;
+  grid-row-gap: 10px;
+
+  width: 96%;
+  margin: 0 2%;
+
+  /*     margin: 0 40px; */
+  /*     gap: 10px; */
+}
+
+fieldset {
+  width: 100%;
+  grid-area: 1 / 1 / 2 / 3;
+
+  display: inline-block;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.horseDefHeader {
+  border-bottom: none;
+}
+
+#umaPane div {
+  padding: 5px;
+}
+
+#umaPane .horseDef {
+  border: 2px solid #aadd9a;
+}
+
+#runPane label:nth-of-type(1) {
+  grid-area: 2 / 1 / 3 / 2;
+}
+
+#runPane input:nth-of-type(1) {
+  grid-area: 3 / 1 / 4 / 2;
+}
+
+#runPane label:nth-of-type(2) {
+  grid-area: 2 / 2 / 3 / 3;
+}
+
+#runPane #seedWrapper {
+  grid-area: 3 / 2 / 4 / 3;
+  width: 100%;
+}
+
+#runPane #run {
+  grid-area: 6 / 2 / 8 / 3;
+
+  cursor: pointer;
+
+  border: none;
+  color: rgba(51, 65, 85, 1);
+  background: linear-gradient(135deg, #de9dd2 0%, #e0e7ff 100%);
+}
+
+#runPane a:nth-of-type(1) {
+  grid-area: 8 / 1 / 9 / 3;
+}
+
+#runPane label:nth-of-type(3) {
+  grid-area: 6 / 1 / 7 / 2;
+}
+
+#runPane select {
+  grid-area: 7 / 1 / 8 / 2;
+
+  cursor: pointer;
+}
+
+fieldset legend {
+  font-size: 20px;
+  color: rgba(51, 65, 85, 1);
+  margin-bottom: 0.25rem;
+}
+
+fieldset > div {
+  display: inline-flex;
+  /*   border-radius: 0.5rem; */
+  background-color: #EEE;
+  /*   box-sizing: border-box;
+  box-shadow: 0 0 0px 1px rgba(0, 0, 0, 0.06); */
+  padding: 0.25rem;
+  width: 200px;
+  font-size: 14px;
+}
+
+fieldset > div input {
+  display: none;
+}
+
+fieldset > div label {
+  flex: 1 1 auto;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  border: none;
+  padding: 0.5rem 0;
+  color: rgba(51, 65, 85, 1);
+  transition: all 0.15s ease-in-out;
+}
+
+fieldset > div input:checked + label {
+  background: linear-gradient(135deg, #de9dd2 0%, #e0e7ff 100%);
+  font-weight: 600;
+}
+
+#runPane label {
+  font-size: 20px;
+  color: rgba(51, 65, 85, 1);
+  margin-bottom: 0.25rem;
+}
+
+#buttonsRow {
+  width: 96%;
+  margin: 0 2%;
+}
+
+#buttonsRow .timeofdaySelect {
+  background: linear-gradient(135deg, #de9dd2 0%, #e0e7ff 100%);
+  border-radius: 0.5rem;
+
+  padding: 8px 20px;
+  display: flex;
+  gap: 20px;
+
+
+  img {
+      cursor: pointer;
+      height: 30px;
+      width: 30px;
+      padding: 5px;
+  }
+  .selected {
+      background: #000;
+      border-radius: 0.5rem;
+  }
+}
+
+#buttonsRow .seasonSelect {
+  background: linear-gradient(135deg, #de9dd2 0%, #e0e7ff 100%);
+  border-radius: 0.5rem;
+
+  padding: 8px 20px;
+  display: flex;
+  gap: 20px;
+
+  img {
+      cursor: pointer;
+      height: 30px;
+      width: 30px;
+      padding: 5px;
+  }
+  .selected {
+      background: #000;
+      border-radius: 0.5rem;
+  }
+}
+
+#buttonsRow div:nth-of-type(4) {
+  background: linear-gradient(135deg, #de9dd2 0%, #e0e7ff 100%);
+  border-radius: 0.5rem;
+
+  padding: 8px 20px;
+  display: flex;
+  gap: 20px;
+
+  .groundSelect {
+      background: #ffffff;
+      border-radius: 0.5rem;
+      cursor: pointer;
+  }
+
+  .weatherSelect {
+      display: flex;
+      gap: 20px;
+
+      img {
+          cursor: pointer;
+          height: 30px;
+          width: 30px;
+          padding: 5px;
+      }
+
+      .selected {
+          background: #000;
+          border-radius: 0.5rem;
+      }
+  }
+}
+
+#buttonsRow .trackSelect {
+  display: flex;
+  gap: 100px;
+
+  background: linear-gradient(135deg, #de9dd2 0%, #e0e7ff 100%);
+  padding: 8px 20px;
+
+  border-radius: 0.25rem;
+
+
+  select {
+      border-radius: 0.25rem;
+      border: none;
+
+      font-weight: 700;
+
+      background: #fff;
+  }
+}
+
+#runPane input {
+  border-radius: 0.5rem;
+  /*     border: solid 1px; */
+  padding: 10px;
+}
+
+#runPane > div:nth-of-type(2),
+#runPane > div:nth-of-type(3) {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* modify checkbox appearance */
+#poskeep,
+#showhp {
+  appearance: none;
+  background-color: #dfe1e4;
+  border-radius: 72px;
+  border-style: none;
+  flex-shrink: 0;
+  height: 20px;
+  width: 30px;
+  margin: 0;
+  position: relative;
+  cursor: pointer;
+}
+
+#poskeep::before,
+#showhp::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  left: -6px;
+  right: -6px;
+}
+
+#poskeep,
+#showhp,
+#poskeep::after,
+#showhp::after {
+  transition: all 100ms ease-out;
+}
+
+#poskeep::after,
+#showhp::after {
+  background-color: #fff;
+  border-radius: 50%;
+  content: "";
+  height: 14px;
+  width: 14px;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+}
+
+#poskeep:hover,
+#showhp:hover {
+  background-color: #c9cbcd;
+  transition-duration: 0s;
+}
+
+#poskeep:checked,
+#showhp:checked {
+  background-color: #6e79d6;
+}
+
+#poskeep:checked::after,
+#showhp:checked::after {
+  left: 13px;
+  background-color: #fff;
+}
+
+#poskeep:checked:hover,
+#showhp:checked:hover {
+  background-color: #535db3;
+}
+
+#poskeep:focus:not(.focus-visible),
+#showhp:focus:not(.focus-visible) {
+  outline: 0;
+}
+
+/* ///////////////////////////////// */

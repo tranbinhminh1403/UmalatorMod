@@ -1,0 +1,21 @@
+{
+    "manifest_version": 2,
+    "name": "Website CSS Enhancer",
+    "version": "1.0",
+    "description": "Improves the CSS of a specific website",
+    "permissions": [
+      "activeTab",
+      "<all_urls>"
+    ],
+    "content_scripts": [
+      {
+        "matches": ["https://alpha123.github.io/uma-tools/umalator-global/*"],
+        "css": ["custom.css"],
+        "js": ["content.js"]
+      }
+    ],
+    "web_accessible_resources": [
+      "tenor.gif",
+      "agnas.jpeg"
+    ]
+  }
